@@ -1,0 +1,26 @@
+# Build output
+build/
+*.so
+*.dylib
+*.o
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# Images, shares, keys and results: never commit them
+# (MANIFEST.csv and SOURCES.md from fetch_public_data.py can be committed)
+results/
+shares/
+keys/
+synthetic/
+*.dcm
+*.mss
+*.msl
