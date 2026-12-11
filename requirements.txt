@@ -1,0 +1,6 @@
+numpy>=1.24
+pydicom>=2.4
+pybind11>=2.10
+pytest>=7
+# Only for scripts/fetch_public_data.py, which downloads the images:
+# idc-index
